@@ -1,132 +1,140 @@
 {
-  "generated_at": "2026-11-24T05:41:17.409383",
+  "generated_at": "2026-12-01T10:17:49.701125",
   "paper_count": 184,
   "schema_version": 2,
   "data": {
-    "executive_summary": "2026년 교육공학 분야에서는 생성형 AI, 학습 분석학, 피드백 메커니즘과 같은 다양한 연구 동향이 두드러졌다. 주요 저널로는 'Learning and Instruction', 'Computers & Education'가 있으며, 연구 내용은 AI 리터러시와 협동 학습 등 교육의 변화와 연계된 영역에 집중되고 있다.",
+    "executive_summary": "최근 교육공학 분야에서는 Generative AI와 학습 분석이 중요한 흐름으로 자리 잡고 있으며, 다양한 교육 환경에서의 적용 연구가 활발히 진행되고 있다. 이러한 경향은 여러 저널에서 다루어지며, 연구자들은 AI 기술이 학습자와 교육자에게 미치는 영향에 대해 탐구하고 있다.",
     "trends": [
       {
-        "title": "생성형 AI의 교육적 활용",
-        "description": "생성형 AI는 교육 분야에서 교수 및 학습 수행을 개선하는 새로운 도구로 주목받고 있다. 'Generative AI in higher education: A bibliometric review of emerging trends'와 같은 논문이 그 예시이다.",
-        "evidence": "교육에서의 생성형 AI, AI 리터러시, AI 튜터링 시스템",
-        "details": "생성형 AI는 최근 교육에서 혁신적 역할을 하고 있으며 연구자들은 이를 통해 학습자 맞춤형 피드백과 환경을 제공하는 방법을 모색하고 있다. 특히, 'Learner agency in revising GenAI‐generated statements of purpose'와 같은 연구는 AI의 영향력을 실질적으로 분석하고 있어 중요한 사례로 평가된다. 연구의 방법론으로는 체계적 문헌 검토와 실험적 접근이 사용되고 있으며, 이러한 연구들은 교수법 개선과 디지털 교육 혁신에 기여할 것으로 기대된다."
+        "title": "Generative AI의 교육적 활용",
+        "description": "Generative AI의 적용이 교육 현장에서 활발히 논의되고 있으며, 수많은 논문이 이 주제를 다루고 있다. 예를 들어, 'Generative AI in higher education: A bibliometric review of emerging trends'와 같은 연구는 이 기술의 발전과 교육적 맥락을 잘 보여준다.",
+        "evidence": "Generative AI in higher education, Exploring the relationship between empowerment in using artificial intelligence for problem-solving, Enhancing AI literacy for educators",
+        "details": "Generative AI는 교육 분야에서 혁신적인 도구로 자리 잡고 있으며, 많은 논문들이 이 기술이 학습자와 교사의 학습 경험을 어떻게 향상시킬 수 있는지를 연구하고 있다. 예를 들어, 생성적 AI 튜터링 시스템 또는 AI 기반 피드백 제공 시스템은 학습자 개인화 및 자기조절학습을 지원할 수 있는 잠재력을 지니고 있다. 연구자들은 이러한 기술의 윤리적 측면 및 교육적 효과를 분석하며, 향후 연구에서도 AI 기술의 지속적인 발전과 통합이 중요한 과제가 될 것이다."
       },
       {
         "title": "학습 분석의 발전",
-        "description": "학습 분석학은 학습자 데이터의 평가를 통해 교육 환경을 최적화하는 중요한 도구로 자리 잡고 있다. 'Learning Analytics to Uncover Ethnic Bias in Educational Texts' 같은 논문이 이 분야의 중요성을 보여준다.",
-        "evidence": "학습 분석학, 자기조절학습, 학생 참여",
-        "details": "학습 분석학의 발전은 교육의 질을 높이기 위한 전략으로 자리하고 있으며, 데이터를 기반으로 학습자의 행동을 분석하고 이를 통해 적절한 학습 지원을 제공하는 방향으로 연구가 진행되고 있다. 'Model-based support for teaching practice and self-efficacy in artificial intelligence-enhanced virtual education' 논문은 이 관점에서 중요한 기여를 하고 있다. 여러 연구들이 다양한 데이터 소스를 활용하며 다각적인 접근을 통해 진행되고 있다."
+        "description": "학습 분석학은 학습 데이터를 측정, 수집, 분석함으로써 교육 환경을 최적화하고자 하는 연구로, 최근 14편의 논문이 발표되었다. 'Learning Analytics to Uncover Ethnic Bias in Educational Texts' 등이 이러한 연구의 일례이다.",
+        "evidence": "Measuring different types and domains of AI knowledge, Evaluating 21st-Century Competencies in Postsecondary Curricula with Large Language Models, The impact of neuroscience and artificial intelligence on feedback",
+        "details": "학습 분석은 교육의 다양한 측면을 이해하고 개선하는 데 중요한 역할을 한다. 학습자의 성과와 행동 패턴을 분석하여 교육자를 위한 맞춤형 피드백을 제공하거나 사회적 불평등을 해소하는 데 기여할 수 있다. 또한, 학습 분석의 발전은 AI와 함께 진화하고 있으며, 향후 더 많은 연구가 다양한 교육맥락에서의 적용에 초점을 맞출 것으로 보인다."
       },
       {
-        "title": "피드백 메커니즘의 다양성",
-        "description": "피드백은 학습과정에서 매우 중요한 역할을 하며, AI 기반의 피드백 시스템이 그 중 하나로 연구되고 있다. 'Feedback source and target matter: Students’ social-psychological perceptions in online asynchronous courses' 논문이 이를 잘 보여준다.",
-        "evidence": "피드백, 협동학습, 인간-AI 협력",
-        "details": "다양한 피드백 방식을 개선하기 위한 연구가 활발히 진행되고 있으며 특히 AI 기반 피드백 시스템이 인간 교사의 피드백을 보완할 수 있는 방법을 모색하고 있다. 'Directive, metacognitive, or a blend of both?'와 같은 논문은 AI가 제공하는 피드백 유형을 비교 분석하며 효과와 수용도를 검토하였다. 이와 같은 연구는 교육 현장에 실질적인 피드백 도구를 제공하는 데 중요한 기여를 할 것으로 기대된다."
+        "title": "자기조절학습의 증가",
+        "description": "자기조절학습(SRL) 관련 연구가 8편 발표되며, 학습자가 자율적으로 학습을 조절하는 과정을 탐구하고 있다. 'Effects of peer feedback and self-assessment on writing'와 같은 논문이 이를 증명한다.",
+        "evidence": "Connecting joint visual attention, community belonging, and self-efficacy in makerspace environments, Tracking college student's learning gains using EEG hyperscanning",
+        "details": "자기조절학습은 학습자에게 중요한 스킬로 자리 잡고 있으며, 최근 연구들은 그 중요성과 효과성을 다양한 환경에서 입증하고 있다. 저자들은 피드백과 자기 평가가 SRL에 미치는 긍정적인 영향을 강조하며, 이를 통해 교육적 성과를 향상시킬 수 있음을 보여준다. 향후 연구는 SRL의 다양한 적용과 이를 지원하는 교육적 전략의 개발에 초점을 맞출 필요가 있다."
       },
       {
-        "title": "협동 학습의 새로운 패러다임",
-        "description": "협동 학습은 학습자 간의 상호작용을 통해 지식을 공동으로 구성하는 학습 방식으로 여러 연구에서 다루어지고 있다. 'From emergency to institutionalisation: Teacher readiness and practices in synchronous hybrid education' 같은 논문이 이를 보여준다.",
-        "evidence": "협동학습, 학습자 참여, 적응형 학습",
-        "details": "협동 학습의 효과를 극대화하기 위한 연구가 진행 중이며, 기술의 발전과 함께 다양한 플랫폼에서 학습자 협력이 이루어지고 있다. 'Exploring the relationship between empowerment in using artificial intelligence for problem-solving' 논문에서는 협동 학습이 문제 해결 능력을 어떻게 향상시키는지를 다루며, 연구자들은 이를 통해 향후 교육과정의 방향성을 제시하고 있다."
+        "title": "AI 윤리와 교사 전문성 개발",
+        "description": "AI의 교육적 활용과 관련된 윤리적 고려가 점차 증가하고 있는 가운데, 교사 전문성 개발에 대한 연구도 활발하게 진행되고 있다. 'Development and evaluation of artificial intelligence literacy training for teacher education students'와 같은 논문이 여기에 포함된다.",
+        "evidence": "Enhancing AI literacy for educators, Fostering students’ computational thinking and mathematical learning through a Scratch-based probability game, Supporting online learners’ regulation skills with the help of learning analytics",
+        "details": "교육 현장에서 AI 기술의 활용이 확산됨에 따라 그 윤리에 대한 논의가 중요해지고 있다. 연구자들은 AI 리터러시를 강화하고 교사들의 전문성을 개발하는 방법을 모색하고 있으며, 이는 기술의 도입이 교육 품질에 미치는 긍정적 영향과 위험성을 균형 있게 고려하기 위한 필수 과정으로 여겨진다. 향후 연구는 AI 적용과 교사 전문성 개발 간의 상호작용을 더욱 심층적으로 탐구해야 한다."
       }
     ],
     "clusters": [
       {
-        "name": "AI 및 기술 통합",
+        "name": "Generative AI와 학습자 중심 교육",
         "topics": [
-          "교육에서의 생성형 AI",
-          "AI 리터러시"
+          "Generative AI",
+          "AI 리터러시",
+          "피드백"
         ],
-        "description": "AI와 기술의 통합은 교육의 여러 분야에서 혁신을 가져오고 있으며, 특히 AI 리터러시 및 생성형 AI의 교육적 활용이 주요 연구 테마로 자리 잡았다."
+        "description": "이 클러스터는 Generative AI가 학습자 중심의 교육 개선에 미치는 영향을 중점적으로 다룬다."
       },
       {
-        "name": "학생 참여 및 자율적 학습",
+        "name": "데이터 기반 교육 혁신",
         "topics": [
+          "학습 분석학",
           "자기조절학습",
-          "학생 참여"
+          "AI 윤리"
         ],
-        "description": "학생의 능동적 참여와 자기주도적 학습은 학습 성과를 높이는 중요한 요소로, 기존 연구들은 이를 증진하기 위한 다양한 방법론을 탐구하고 있다."
+        "description": "데이터를 통해 교육 품질을 높이기 위한 다양한 연구와 혁신적 접근법을 포함한다."
       },
       {
-        "name": "피드백 및 학습 결과",
+        "name": "교사 전문성 개발과 기술",
         "topics": [
-          "피드백",
-          "협동학습"
+          "교사 전문성 개발",
+          "인간-AI 협력",
+          "적응형 학습"
         ],
-        "description": "피드백의 질과 유형이 학생의 학습 결과에 미치는 영향을 탐구하는 연구가 활발히 진행되며, 협동 학습을 통한 학습 성과 향상 또한 주목받고 있다."
+        "description": "교사들이 AI 기술을 효과적으로 활용할 수 있도록 지원하는 연구 흐름을 형성한다."
       }
     ],
     "gaps": [
       {
-        "area": "AI 피드백의 효과",
-        "description": "현재 AI 피드백이 교육적으로 충분히 평가되지 않고 있으며, 그 효과성에 대한 연구가 부족하다.",
-        "opportunity": "AI 피드백이 인간 피드백에 미치는 영향을 분석하는 연구를 통해 이 공백을 메울 수 있을 것이다."
+        "area": "AI 피드백의 효과성",
+        "description": "AI 기반 피드백의 교육적 효과에 대한 연구가 거의 없으며, 인간 피드백과 비교 연구가 필요하다.",
+        "opportunity": "AI와 인간 피드백의 효과를 정량적으로 비교하는 연구를 진행할 수 있다."
       },
       {
-        "area": "실천적 적용 사례",
-        "description": "이론적 연구는 많지만, 직접적인 실천 사례가 부족하여 실제 현장에 적용하기 어렵다.",
-        "opportunity": "AI 및 데이터 분석을 활용한 실제 교육 현장에서의 적용 사례 연구를 추진함으로써 이 문제를 해결할 수 있다."
+        "area": "가상현실의 교육적 활용",
+        "description": "가상현실(VR)의 교육적 효과가 제한적으로 연구되고 있으며, 실제 효과에 대한 실증적 데이터가 부족하다.",
+        "opportunity": "VR 환경에서의 교육적 효과를 측정하는 실증 연구를 추진할 수 있다."
       },
       {
-        "area": "다양한 피드백 접근법",
-        "description": "단일 피드백 방식에 대한 연구가 대부분이어서 다양한 피드백 유형에 대한 종합적 연구가 미비하다.",
-        "opportunity": "AI 기반 및 인간 기반 피드백을 통합한 다각적인 연구를 통해 이 공백을 채울 수 있다."
+        "area": "AI 윤리 연구",
+        "description": "AI의 교육적 응용에서 윤리적 딜레마를 다룬 연구가 부족하여 혼란이 발생할 수 있다.",
+        "opportunity": "AI 윤리에 관한 교육적 프레임워크 개발 연구를 통해 문제를 해결할 수 있다."
       },
       {
-        "area": "프로페셔널 개발의 AI 통합",
-        "description": "교사의 전문성 개발에서 AI의 통합에 대한 연구가 부족하여 실질적 기여가 미비하다.",
-        "opportunity": "교사 전문성 향상을 위한 AI 통합 프로그램에 대한 연구개발을 통해 이 공백을 메울 수 있다."
+        "area": "인터랙티브 학습 시스템",
+        "description": "사용자 경험 및 참여를 극대화하는 인터랙티브 학습 시스템에 대한 연구가 미미하다.",
+        "opportunity": "사용자 중심의 인터랙티브 학습 시스템을 개발하여 이를 교육 현장에 적용할 수 있다."
+      },
+      {
+        "area": "AI와 자기조절학습의 통합",
+        "description": "AI 도구와 자기조절학습 (SRL)의 통합 연구가 부족하여 교육 전략이 제한적이다.",
+        "opportunity": "AI 도구를 자율 학습 지원 시스템에 통합하는 효과를 연구할 수 있다."
       }
     ],
     "methodology": {
-      "dominant": "현재는 체계적 문헌 검토가 주로 활용되고 있으며, 이를 통해 기존 연구를 종합적으로 분석하는 경향이 있다.",
-      "emerging": "AI 기반의 자동화된 데이터 분석 및 조합 방법론이 새롭게 등장하고 있다.",
-      "missing": "실험적 방법론이 충분히 활용되지 않고 있으며 실제 교육 현장에서의 응용 가능성을 탐구할 필요가 있다."
+      "dominant": "현재 강세를 보이는 방법론으로는 체계적 문헌 검토가 있으며, 광범위한 문헌 분석을 통해 신뢰성을 보장하기 때문이다.",
+      "emerging": "설계 기반 연구(Design-Based Research, DBR)가 새롭게 주목받고 있다.",
+      "missing": "그러나 실험적 연구 방법이 상대적으로 덜 활용되고 있으며, AI 적용의 인과관계를 명확히 분석할 필요가 있다."
     },
     "recommendations": [
       {
-        "question": "AI 피드백이 학습 성과에 미치는 영향은 무엇인가?",
-        "rationale": "AI 피드백의 교육적 효과를 평가하여 실제 교육 현장에 적용할 수 있는 기초 자료를 제공해야 한다.",
-        "method": "실험적 연구 방법론",
+        "question": "Generative AI가 학습자의 창의성에 미치는 영향은 무엇인가?",
+        "rationale": "창의성 향상 여부에 대한 교육적 논쟁으로, 이 연구가 필요하다.",
+        "method": "혼합 연구 방법론(qualitative and quantitative) 사용을 권장한다.",
         "journals": [
           "Computers & Education",
           "Educational Technology Research & Development"
         ]
       },
       {
-        "question": "협동 학습이 문제 해결 능력에 미치는 영향은 무엇인가?",
-        "rationale": "협동 학습 방식의 구체적 효과를 측정하는 연구가 필요하다.",
-        "method": "혼합 방법 연구",
+        "question": "AI 피드백이 인간 피드백에 비해 학습 효과에 미치는 차이는?",
+        "rationale": "AI와 인간 피드백 비교 연구의 부족을 해결할 필요가 있다.",
+        "method": "실험적 방법을 통한 비교 연구",
         "journals": [
           "Learning and Instruction",
           "British Journal of Educational Technology"
         ]
       },
       {
-        "question": "AI와 인간 피드백의 통합이 학습자 경험에 미치는 영향은 무엇인가?",
-        "rationale": "두 피드백 방식의 통합 효과를 실질적으로 검토할 필요가 있다.",
-        "method": "사례 연구",
+        "question": "VR 기반 학습이 자기조절학습에 미치는 효과는?",
+        "rationale": "가상현실의 교육적 효과 분석이 부족함을 보완해야 한다.",
+        "method": "사례 연구 및 인터뷰를 통한 질적 연구",
         "journals": [
           "Internet and Higher Education",
           "Journal of Learning Analytics"
         ]
       },
       {
-        "question": "AI 리터러시 향상을 위한 효과적인 교육 방법은 무엇인가?",
-        "rationale": "AI 리터러시 교육의 중요성이 증가하고 있는 만큼, 구체적 교육 방법론을 탐구해야 한다.",
-        "method": "체계적 문헌 검토",
+        "question": "AI 윤리와 교육적 프레임워크의 관계는?",
+        "rationale": "AI 윤리에 대한 교육적 접근의 필요성을 반영한 연구가 필요하다.",
+        "method": "문헌 검토 및 체계적 접근법 활용",
         "journals": [
-          "British Journal of Educational Technology",
+          "Computers and Education AI",
           "Educational Technology Research & Development"
         ]
       },
       {
-        "question": "교사의 전문성 개발 과정에서 AI의 역할은 무엇인가?",
-        "rationale": "AI가 교사의 교육 전문성을 어떻게 증진시킬 수 있는지를 연구할 필요가 있다.",
-        "method": "질적 연구",
+        "question": "AI 도구의 자기조절학습 지원 가능성은?",
+        "rationale": "AI와 SRL의 융합 연구가 미진하므로 이를 보완해야 한다.",
+        "method": "경험적 연구 및 체험 사례 분석",
         "journals": [
-          "Learning and Instruction",
-          "Educational Technology Research & Development"
+          "British Journal of Educational Technology",
+          "Learning and Instruction"
         ]
       }
     ]
